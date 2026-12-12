@@ -12,8 +12,8 @@ Reefglass is an offline, zero-dependency saltwater aquarium simulator for browse
 
 Try the live demo above, then pick one of these small tasks. None requires Xcode.
 
-- **[Clean up the shared reef banner (#113)](https://github.com/opethlike/reefglass-aquarium/issues/113):** Fix the wording and resident counts in the browser.
 - **[Test saved visitor schedules (#66)](https://github.com/opethlike/reefglass-aquarium/issues/66):** Add one focused Node test for Drifting Reef timer defaults and limits. No simulation changes needed.
+- **[Test fish swimming profiles (#14)](https://github.com/opethlike/reefglass-aquarium/issues/14):** Check that every fish has the swimming profile the simulator needs. Node only, no browser or Xcode.
 - **[Show faded controls when you tab to them (#68)](https://github.com/opethlike/reefglass-aquarium/issues/68):** Fix one keyboard navigation behavior in the browser.
 
 Please comment on the issue before starting so two people don’t work on the same fix. If you’ve already contributed to Reefglass, give newcomers first dibs on these three. The [contributor guide](CONTRIBUTING.md) covers the offline browser smoke test and `npm test`.
